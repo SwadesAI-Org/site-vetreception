@@ -19,7 +19,7 @@ faq:
   - q: "What happens to a call that comes in at 3am?"
     a: "It gets answered. VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — including the ones that arrive at 3am. The call is triaged against the practice's own written emergency protocol, and if it results in an appointment, that booking is written into the PIMS. The front desk gets a written summary rather than a voicemail to work through, so the morning starts with the schedule already reflecting what came in overnight instead of a queue of messages to listen to and re-enter."
   - q: "Which practice management systems does VetReception write into?"
-    a: "Coverage varies by system, and each integration page describes what is read and what is written. There are dedicated pages for Avimark, Cornerstone, ezyVet, Shepherd, and Vetspire, plus a general page on what a PIMS integration phone system has to read and write. The integration work behind the booking loop shipped as \"Close the loops: week 1, integrated\" (swades-ai/studio-os#1917, merged 2026-10-27), which closed the booking-and-summary loop end to end within the first week of going live."
+    a: "Coverage varies by system, and each integration page describes what is read and what is written. There are dedicated pages for Avimark, Cornerstone, ezyVet, Shepherd, and Vetspire, plus a general page on what a PIMS integration phone system has to read and write."
 ---
 
 <span data-studio-release="f922286a3ee2fa804986c183a26efd9089de9922d096cb9b7d048ed9de3495f4" hidden></span>
@@ -84,10 +84,6 @@ A practice can run both. Nothing about answering calls conflicts with sending re
 VetReception is priced per practice, based on call volume and the integrations you need, rather than per seat. There is no public tier list, because the configuration depends on which PIMS you run and how many lines need covering. The [veterinary practices pricing](/pricing-for-veterinary-practices/) page describes how the pricing is structured, and the [VetReception pricing](/vetreception-pricing-billing-loop-dunning-is-chased-read-back-by-stripe-and-floo/) page covers the billing loop itself.
 
 AllyDVM's pricing is not public as of 2026-10-04. We are not going to estimate it, and any comparison table that fills that cell with a number is guessing.
-
-## What shipped recently
-
-The integration work behind the PIMS booking loop shipped as "Close the loops: week 1, integrated" (swades-ai/studio-os#1917, merged 2026-10-27). In practice that means the booking-and-summary loop is closed end to end within the first week of a practice going live, rather than the booking landing in one system and the summary in another. The [VetReception integrations](/works-with-the-software-veterinary-practices-already-run/) page lists the systems covered.
 
 ## Compliance and clinical boundaries
 

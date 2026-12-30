@@ -17,9 +17,7 @@ faq:
   - q: "What does the front desk actually receive after an overnight call?"
     a: "A written summary per call, not a voicemail to work through. The summary covers what the client wanted, how the call was triaged against the practice's protocol, and what was booked. The booking itself is written into the PIMS, so the schedule the front desk opens in the morning already contains the overnight appointments. The practical test is week one: run it for a week and check whether the morning schedule matches the calls that came in overnight."
   - q: "Which PIMS systems does VetReception write bookings into?"
-    a: "VetReception connects to the practice management systems veterinary practices already run, including Avimark, Cornerstone, ezyVet, Shepherd, and Vetspire. The integrations page covers the full list and what each connection reads and writes. The important distinction is write-back: a booking written into the PIMS appears on the schedule without anyone re-keying it, whereas a booking read out to a person still has to be entered by hand. That difference is what the integration work shipped in swades-ai/studio-os#1917 was built to close."
-  - q: "What changed in the recent integration release?"
-    a: "Close the loops: week 1, integrated. The work shipped in swades-ai/studio-os#1917 and merged on 2026-10-27. It closes the loop between the call, triage against the practice's own written emergency protocol, the booking written into the PIMS, and the written summary the front desk receives. Integration was previously the gap we admitted on comparison pages: calls could be answered and triaged, but the return path into the practice's software and back to the front desk was the weak point. That return path is now the product."
+    a: "VetReception connects to the practice management systems veterinary practices already run, including Avimark, Cornerstone, ezyVet, Shepherd, and Vetspire. The integrations page covers the full list and what each connection reads and writes. The important distinction is write-back: a booking written into the PIMS appears on the schedule without anyone re-keying it, whereas a booking read out to a person still has to be entered by hand."
 ---
 
 <span data-studio-release="3540670e04053fa79da098abfb5071ed7d2dd46ae6b3f37d754d06ce2ed7801b" hidden></span>
@@ -83,12 +81,6 @@ If you are still narrowing the field, the [VetReception comparison hub](/compare
 VetReception is priced from the current price book, and the figure is resolved at the point of publication rather than typed into this page, so the number you see is the current one rather than a figure frozen into a comparison page. Pricing scales with call volume rather than with the number of veterinarians, which matters for a practice whose overnight volume is seasonal. Our [veterinary practices pricing](/pricing-for-veterinary-practices/) page explains how the figure is built and what it scales with.
 
 DialIQ's pricing is not public. We have no tier list, no per-minute rate, and no published as-of date, so any number we printed for them would be a guess. Ask them for a quote against your actual call volume and compare it to ours on the same basis.
-
-## What shipped recently
-
-Close the loops: week 1, integrated. The integration work that closes the loop between call, triage, booking, and the front desk summary shipped in swades-ai/studio-os#1917 and merged on 2026-10-27. For a comparison page, that matters because integration was the gap we used to admit: a call could be answered and triaged, but the loop back into the practice's software and back to the front desk was the weak point.
-
-That loop is now the product. A call arrives, triage runs against the practice's own written emergency protocol, the booking is written into the PIMS, and the front desk gets a written summary. Week one is the test: a practice can run it for a week and see whether the morning schedule matches the overnight calls.
 
 ## Compliance and clinical boundaries
 
