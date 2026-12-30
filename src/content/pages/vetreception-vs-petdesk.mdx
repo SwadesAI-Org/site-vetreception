@@ -15,7 +15,7 @@ faq:
   - q: "What does PetDesk cost, and what does VetReception cost?"
     a: "PetDesk's pricing is not public, so we cannot tell you what it costs and we will not estimate it — ask them directly. VetReception is priced per practice against call volume and the integrations you need, and the figure is resolved from the price book rather than quoted as a static number on a page. The veterinary practices pricing page explains what moves the number, and there is a calculator if you want to model it against your own call volume before you talk to anyone."
   - q: "Does the booking actually land in our PIMS, or does it arrive as a message?"
-    a: "Booking is written into the PIMS, and the front desk gets a written summary rather than a voicemail to work through. That distinction is the whole point: a voicemail means someone re-listens and re-enters, which is the labour you were trying to remove. The integration gap we previously admitted on this page is closed — Close the loops: week 1, integrated shipped in swades-ai/studio-os#1917 and merged on 2026-10-27. The integrations page lists the systems covered, including Avimark, Cornerstone, ezyVet, Shepherd and Vetspire."
+    a: "Booking is written into the PIMS, and the front desk gets a written summary rather than a voicemail to work through. That distinction is the whole point: a voicemail means someone re-listens and re-enters, which is the labour you were trying to remove. The integrations page lists the systems covered, including Avimark, Cornerstone, ezyVet, Shepherd and Vetspire."
   - q: "What happens to a call that is genuinely an emergency?"
     a: "It is triaged against your written protocol and routed to a named person at the practice. VetReception does not give clinical advice and does not make clinical decisions; it sorts the call according to the rules your practice wrote and hands it to the human your protocol says should receive it. That boundary is deliberate. An AI that answers a clinical question is a liability, while a system that applies your protocol consistently at 3am and routes correctly is doing the part of the job that is mechanical."
   - q: "We already run PetDesk. Is there a reason to add a phone layer on top?"
@@ -80,10 +80,6 @@ Choose both if both are true, which is common in a one-to-six-veterinarian pract
 ## How pricing works
 
 Neither product publishes a price list. PetDesk's pricing is not public, so the only way to get a number is to ask them. VetReception is priced per practice against call volume and the integrations you need, and the figure is resolved from the price book rather than quoted as a static number on a page. [Veterinary practices pricing](/pricing-for-veterinary-practices/) explains what moves the number, and [what veterinary practices spend on this](/what-veterinary-practices-spend-on-this-a-calculator/) is the calculator version if you want to model it against your own call volume.
-
-## What shipped recently
-
-The integration gap we used to admit on this page is closed. Close the loops: week 1, integrated shipped in swades-ai/studio-os#1917 and merged on 2026-10-27, which means the call-to-booking loop is live from the first week rather than being a roadmap item. For a practice switching from a competitor, that changes the migration conversation: the question is no longer whether the booking lands in the PIMS, but which PIMS you run and what the cutover looks like.
 
 ## Compliance and clinical boundaries
 
